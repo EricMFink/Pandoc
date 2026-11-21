@@ -222,9 +222,9 @@ $endif$
 %\setlength{\droptitle}{-3cm}
 
 \title{\Large\textbf{{$title$}$if(subtitle)$:\\$subtitle$$endif$}}
-\author{$for(author)${$author.name$}$if(author.affiliation)$\\$author.affiliation$$endif$$if(author.address)$\\$author.address$$endif$$if(author.email)$\\$author.email$$endif$$endfor$}
+\author{$for(author)${$author.name$}$if(author.affiliation)$\\$author.affiliation$$endif$$if(author.address)$\\$author.address$$endif$$if(author.email)$\\$author.email$$endif$$if(author.date)$\\$author.date$$endif$$endfor$}
 
-\date{}
+\date{$date$}
 % Aligns "thanks" footnote symbol with left margin
 %\setlength\thanksmarkwidth{.5em}
 %\setlength\thanksmargin{-\thanksmarkwidth}
